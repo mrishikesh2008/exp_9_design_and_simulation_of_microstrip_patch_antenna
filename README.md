@@ -121,10 +121,12 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 ## Observations
 
 *(Include your own table / plots relevant to the experiment.)*
+<img width="1170" height="1306" alt="image" src="https://github.com/user-attachments/assets/637cf9ef-9de1-4846-865a-c8aa89775d22" />
 
 
 
 ### Graphs
+<img width="1170" height="1817" alt="image" src="https://github.com/user-attachments/assets/334a27ac-f7bd-4f3f-837e-6f466059e949" />
 
 
 * S11 vs frequency
